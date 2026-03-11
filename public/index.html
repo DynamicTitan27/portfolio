@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#projects">Project Showcase</a>
+        <a href="#add">Add New Project</a>
+    </nav>
+    <section id="about">
+        <h1>About Me</h1>
+        <p>I am a 3rd year student</p>
+    </section>
+    <section id="projects">
+        <h1>Project Showcase</h1>
+        <div id="project-list"></div>
+    </section>
+    <section id="add">
+        <h1>Add New Project</h1>
+        <div class="form-container">
+            <form id="project-form">
+                <input type="text" id="title" placeholder="Project Title" pattern="^[a-zA-Z0-9 ]{5,50}$" required>
+                <label><input type="checkbox" name="tech" value="Web"> Web</label>
+                <label><input type="checkbox" name="tech" value="ML"> ML</label>
+                <label><input type="checkbox" name="tech" value="UI/UX"> UI/UX</label>
+                <input type="url" id="github" placeholder="GitHub URL" pattern="^https://github\.com/.*" required>
+                <input type="number" id="cgpa" placeholder="CGPA" min="0" max="10" step="0.01" required>
+                <button type="submit">Submit</button>
+            </form>
+            <div id="preview">
+                <h3>Preview</h3>
+                <h4 id="prev-title"></h4>
+                <p id="prev-tech"></p>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
